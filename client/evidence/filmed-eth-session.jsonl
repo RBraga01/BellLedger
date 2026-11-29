@@ -1,0 +1,5 @@
+{"at":1795979497723,"session":"56150fa05073","provider":"OKX","symbol":"ETH-USDT","type":"request","request":{"id":"79db20497dbc","op":"subscribe","args":[{"channel":"tickers","instId":"ETH-USDT"}]}}
+{"at":1795979497967,"session":"56150fa05073","provider":"OKX","symbol":"ETH-USDT","type":"ack","event":"subscribe","requestId":"79db20497dbc","channel":"tickers"}
+{"at":1795979497970,"session":"56150fa05073","provider":"OKX","symbol":"ETH-USDT","type":"first_tick","quote":{"last":"1672.91","bid":"1672.82","ask":"1672.83","ts":1795979497571}}
+{"at":1795979528980,"session":"56150fa05073","provider":"OKX","symbol":"ETH-USDT","type":"request","request":{"id":"eccc12564cd7","op":"unsubscribe","args":[{"channel":"tickers","instId":"ETH-USDT"}]}}
+{"at":1795979529222,"session":"56150fa05073","provider":"OKX","symbol":"ETH-USDT","type":"ack","event":"unsubscribe","requestId":"eccc12564cd7","channel":"tickers"}

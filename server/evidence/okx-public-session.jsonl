@@ -1,0 +1,5 @@
+{"at":1795979208430,"session":"e113cc2bf585","provider":"OKX","symbol":"BTC-USDT","type":"request","request":{"id":"7fc329a222c0","op":"subscribe","args":[{"channel":"tickers","instId":"BTC-USDT"}]}}
+{"at":1795979208690,"session":"e113cc2bf585","provider":"OKX","symbol":"BTC-USDT","type":"ack","event":"subscribe","requestId":"7fc329a222c0","channel":"tickers"}
+{"at":1795979208693,"session":"e113cc2bf585","provider":"OKX","symbol":"BTC-USDT","type":"first_tick","quote":{"last":"60666.8","bid":"60666.7","ask":"60666.8","ts":1795979208469}}
+{"at":1795979209087,"session":"e113cc2bf585","provider":"OKX","symbol":"BTC-USDT","type":"request","request":{"id":"d7a446dc833f","op":"unsubscribe","args":[{"channel":"tickers","instId":"BTC-USDT"}]}}
+{"at":1795979209347,"session":"e113cc2bf585","provider":"OKX","symbol":"BTC-USDT","type":"ack","event":"unsubscribe","requestId":"d7a446dc833f","channel":"tickers"}

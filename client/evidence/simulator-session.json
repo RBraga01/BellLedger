@@ -1,0 +1,53 @@
+{
+  "source": "Official Even Hub Simulator 0.9.5, Windows x64, native glasses framebuffer",
+  "exchange": "OKX public WebSocket, spot ticker ETH-USDT",
+  "session": "56150fa05073",
+  "recordingStartUtc": "2026-11-29T19:11:22.840303+00:00",
+  "durationSeconds": 56.031,
+  "nativePixels": [
+    576,
+    288
+  ],
+  "nativeFrames": 449,
+  "captureFps": 8,
+  "gestures": [
+    {
+      "seconds": 4.009,
+      "input": "down",
+      "description": "Select Ethereum"
+    },
+    {
+      "seconds": 8.007,
+      "input": "click",
+      "description": "Review Ethereum"
+    },
+    {
+      "seconds": 14.003,
+      "input": "click",
+      "description": "Start the ticker subscription"
+    },
+    {
+      "seconds": 40.016,
+      "input": "click",
+      "description": "Review stop"
+    },
+    {
+      "seconds": 46.017,
+      "input": "click",
+      "description": "Stop the subscription"
+    },
+    {
+      "seconds": 53.009,
+      "input": "click",
+      "description": "Return to market selection"
+    }
+  ],
+  "baselineUsdt": "1672.91",
+  "uniqueSampledQuoteTimestamps": 24,
+  "lastTradeAtStopUsdt": "1671.89",
+  "finalProviderAck": "unsubscribe",
+  "returnToMarketSelectionVerified": true,
+  "receipts": "filmed-eth-session.jsonl",
+  "nativeDisplayStill": "native-live.png",
+  "displayNote": "The PNG composites the native transparent framebuffer over black."
+}

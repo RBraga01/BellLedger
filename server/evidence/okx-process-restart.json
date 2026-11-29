@@ -1,0 +1,146 @@
+{
+  "source": "OKX public spot tickers",
+  "beforeRestart": {
+    "provider": "OKX",
+    "state": "live",
+    "symbol": "ETH-USDT",
+    "ack": "subscribe",
+    "quote": {
+      "last": "1671.89",
+      "bid": "1671.83",
+      "ask": "1671.84",
+      "ts": 1795979528271
+    },
+    "baseline": "1671.89",
+    "changePct": "+0.00",
+    "updatedAt": 1795979528513,
+    "error": null
+  },
+  "afterRestart": {
+    "provider": "OKX",
+    "state": "live",
+    "symbol": "ETH-USDT",
+    "ack": "subscribe",
+    "quote": {
+      "last": "1671.84",
+      "bid": "1671.8",
+      "ask": "1671.81",
+      "ts": 1795979530171
+    },
+    "baseline": "1671.89",
+    "changePct": "-0.00",
+    "updatedAt": 1795979530456,
+    "error": null
+  },
+  "stopAcknowledgement": "unsubscribe",
+  "afterSecondRestart": "idle",
+  "events": [
+    {
+      "at": 1795979528259,
+      "session": "38b2f518736f",
+      "provider": "OKX",
+      "symbol": "ETH-USDT",
+      "type": "request",
+      "request": {
+        "id": "e72938a79700",
+        "op": "subscribe",
+        "args": [
+          {
+            "channel": "tickers",
+            "instId": "ETH-USDT"
+          }
+        ]
+      }
+    },
+    {
+      "at": 1795979528510,
+      "session": "38b2f518736f",
+      "provider": "OKX",
+      "symbol": "ETH-USDT",
+      "type": "ack",
+      "event": "subscribe",
+      "requestId": "e72938a79700",
+      "channel": "tickers"
+    },
+    {
+      "at": 1795979528512,
+      "session": "38b2f518736f",
+      "provider": "OKX",
+      "symbol": "ETH-USDT",
+      "type": "first_tick",
+      "quote": {
+        "last": "1671.89",
+        "bid": "1671.83",
+        "ask": "1671.84",
+        "ts": 1795979528271
+      }
+    },
+    {
+      "at": 1795979530193,
+      "session": "117817313cbd",
+      "provider": "OKX",
+      "symbol": "ETH-USDT",
+      "type": "request",
+      "request": {
+        "id": "7a9a48003286",
+        "op": "subscribe",
+        "args": [
+          {
+            "channel": "tickers",
+            "instId": "ETH-USDT"
+          }
+        ]
+      }
+    },
+    {
+      "at": 1795979530455,
+      "session": "117817313cbd",
+      "provider": "OKX",
+      "symbol": "ETH-USDT",
+      "type": "ack",
+      "event": "subscribe",
+      "requestId": "7a9a48003286",
+      "channel": "tickers"
+    },
+    {
+      "at": 1795979530455,
+      "session": "117817313cbd",
+      "provider": "OKX",
+      "symbol": "ETH-USDT",
+      "type": "first_tick",
+      "quote": {
+        "last": "1671.84",
+        "bid": "1671.8",
+        "ask": "1671.81",
+        "ts": 1795979530171
+      }
+    },
+    {
+      "at": 1795979530579,
+      "session": "117817313cbd",
+      "provider": "OKX",
+      "symbol": "ETH-USDT",
+      "type": "request",
+      "request": {
+        "id": "af9e1a73459c",
+        "op": "unsubscribe",
+        "args": [
+          {
+            "channel": "tickers",
+            "instId": "ETH-USDT"
+          }
+        ]
+      }
+    },
+    {
+      "at": 1795979530832,
+      "session": "117817313cbd",
+      "provider": "OKX",
+      "symbol": "ETH-USDT",
+      "type": "ack",
+      "event": "unsubscribe",
+      "requestId": "af9e1a73459c",
+      "channel": "tickers"
+    }
+  ]
+}

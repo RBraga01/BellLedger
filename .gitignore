@@ -1,0 +1,13 @@
+node_modules/
+dist/
+*.ehpk
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+.env.*
+!.env.example
+.local/
+*.sqlite*
+*.log
+.DS_Store

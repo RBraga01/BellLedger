@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#101511" />
+    <title>BellLedger · Market watch</title>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="brand">
+          <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true">
+            <path
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M5 23V10m7 12V6m7 19V13m7 7v-9"
+            /></svg
+          ><strong>BellLedger</strong>
+        </div>
+        <span class="venue">OKX · SPOT MARKETS</span>
+      </header>
+      <section class="console">
+        <div class="caption">
+          <span>Wearable display</span
+          ><span id="bridge">Connecting to glasses…</span>
+        </div>
+        <div class="glass">
+          <canvas
+            width="576"
+            height="288"
+            aria-label="Market watch display"
+          ></canvas>
+        </div>
+        <p id="spoken" class="sr" aria-live="polite"></p>
+        <nav aria-label="Display controls">
+          <button id="previous">↑ Previous</button
+          ><button id="next">↓ Next</button><button id="choose">Select</button>
+        </nav>
+      </section>
+      <footer>Public market data <span>·</span> Prices in USDT</footer>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
